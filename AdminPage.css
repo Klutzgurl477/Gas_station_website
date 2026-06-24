@@ -1,0 +1,182 @@
+.admin-login {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--bg);
+}
+
+.admin-login-card {
+  background: var(--white);
+  border: 1px solid rgba(0,0,0,0.08);
+  padding: 50px 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 40px rgba(0,0,0,0.1);
+  text-align: center;
+  width: 100%;
+  max-width: 400px;
+}
+
+.admin-login-card h2 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--red);
+  margin-bottom: 10px;
+}
+
+.admin-login-card p {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  margin-bottom: 28px;
+}
+
+.admin-input {
+  width: 100%;
+  padding: 13px 16px;
+  background: var(--bg);
+  border: 1px solid rgba(0,0,0,0.12);
+  border-radius: 6px;
+  font-size: 1rem;
+  color: var(--text);
+  margin-bottom: 16px;
+  transition: border-color 0.3s;
+  font-family: 'Inter', sans-serif;
+}
+
+.admin-input:focus {
+  outline: none;
+  border-color: var(--red);
+}
+
+.admin-error {
+  color: var(--red);
+  font-size: 0.85rem;
+  margin-bottom: 14px;
+}
+
+.admin-btn {
+  background: var(--red);
+  color: var(--white);
+  border: none;
+  padding: 14px 30px;
+  border-radius: 6px;
+  font-family: 'Oswald', sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  width: 100%;
+  box-shadow: 0 4px 16px rgba(215, 2, 3, 0.3);
+}
+
+.admin-btn:hover {
+  background: var(--red-dark);
+  box-shadow: 0 8px 28px rgba(215, 2, 3, 0.4);
+}
+
+.admin-page {
+  min-height: 100vh;
+  background: var(--bg);
+  padding: 60px 8%;
+}
+
+.admin-header {
+  margin-bottom: 44px;
+}
+
+.admin-header h1 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 2.4rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--red);
+  margin-bottom: 8px;
+}
+
+.admin-header p {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  text-align: left;
+}
+
+.admin-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 36px;
+}
+
+.admin-card {
+  background: var(--white);
+  border: 1px solid rgba(0,0,0,0.07);
+  padding: 36px 28px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 16px var(--shadow);
+}
+
+.admin-card h3 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  margin-bottom: 22px;
+}
+
+.admin-price-input {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+
+.dollar-sign {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: var(--red);
+}
+
+.price-field {
+  width: 120px;
+  font-size: 2rem;
+  font-weight: 700;
+  font-family: 'Oswald', sans-serif;
+  text-align: center;
+  padding: 10px 8px;
+  margin-bottom: 0;
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid rgba(0,0,0,0.1);
+  border-radius: 6px;
+}
+
+.save-btn {
+  width: auto;
+  padding: 14px 50px;
+  font-size: 1rem;
+  display: block;
+  margin-bottom: 24px;
+}
+
+.admin-back {
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-size: 0.9rem;
+  display: inline-block;
+  transition: color 0.2s;
+}
+
+.admin-back:hover { color: var(--red); }
+
+@media (max-width: 768px) {
+  .admin-page { padding: 40px 6%; }
+  .admin-cards { grid-template-columns: 1fr; }
+  .admin-login-card { margin: 20px; }
+}

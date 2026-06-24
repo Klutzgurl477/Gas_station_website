@@ -1,0 +1,114 @@
+.fuel-section {
+    padding: 100px 8%;
+    background: var(--red);
+    text-align: center;
+}
+  
+.fuel-section .section-eyebrow {
+    color: rgba(255,255,255,0.7);
+}
+  
+.fuel-section .section-heading {
+    color: var(--white);
+    margin-bottom: 60px;
+}
+  
+.fuel-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    max-width: 900px;
+    margin: 0 auto 30px;
+}
+  
+.fuel-card {
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 12px;
+    padding: 44px 24px;
+    position: relative;
+    overflow: hidden;
+    backdrop-filter: blur(4px);
+    transition: transform 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
+}
+  
+.fuel-card:hover {
+    transform: translateY(-10px);
+    background: rgba(255,255,255,0.2);
+    box-shadow: 0 24px 50px rgba(0,0,0,0.15);
+}
+  
+.fuel-glow {
+    position: absolute;
+    bottom: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 200px;
+    height: 120px;
+    background: radial-gradient(ellipse, rgba(255,255,255,0.1) 0%, transparent 70%);
+    pointer-events: none;
+}
+  
+.fuel-type-label {
+    font-family: 'Oswald', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.7);
+    margin-bottom: 16px;
+}
+  
+.fuel-price {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    line-height: 1;
+    margin-bottom: 16px;
+}
+  
+.fuel-dollar {
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: rgba(255,255,255,0.8);
+    margin-top: 10px;
+    margin-right: 2px;
+}
+  
+.fuel-amount {
+    font-family: 'Oswald', sans-serif;
+    font-size: 5.5rem;
+    font-weight: 700;
+    color: var(--white);
+    letter-spacing: -0.02em;
+}
+  
+.fuel-cents {
+    font-family: 'Oswald', sans-serif;
+    font-size: 2rem;
+    font-weight: 600;
+    color: rgba(255,255,255,0.7);
+    margin-top: 10px;
+}
+  
+.fuel-octane {
+    font-size: 0.8rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.6);
+}
+  
+.fuel-disclaimer {
+    font-size: 0.78rem;
+    color: rgba(255,255,255,0.5);
+    letter-spacing: 0.05em;
+    margin-top: 10px;
+}
+  
+@media (max-width: 700px) {
+    .fuel-section { padding: 70px 6%; }
+    .fuel-grid { grid-template-columns: 1fr; max-width: 320px; }
+    .fuel-amount { font-size: 4.5rem; }
+}
+  
