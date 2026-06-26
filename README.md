@@ -39,4 +39,4 @@ Open [http://localhost:5173](http://localhost:5173) in your browser.
 
 ## Deployment
 
-Deployed on [Netlify](https://netlify.com).
+Deployed on [Netlify](https://netlify.com) — live at [https://fastbreakgas.netlify.app](https://fastbreakgas.netlify.app).
